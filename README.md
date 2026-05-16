@@ -1,7 +1,7 @@
 📊 Student Marks Predictor – ML Web App
 
 🚀 Live Demo:
-👉 https://your-live-app-link-here.com
+👉 https://student-marks-predictor-ml-webapp.onrender.com/
 
 A modern Machine Learning web application built with Flask that predicts student marks based on study hours using Linear Regression.
 The project features a professional Glassmorphism UI with a blurred background and real-time predictions.
